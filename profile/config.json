@@ -1,0 +1,120 @@
+{
+  "username": "satyamsrj",
+  "name": "SATYAM",
+  "role": "Edge AI Researcher & Autonomous Drone Systems Engineer",
+  "location": "Ghaziabad, India",
+  "photo": {
+    "path": "profile/photo.jpg",
+    "crop": {
+      "left": 310,
+      "top": 80,
+      "width": 400,
+      "height": 400
+    },
+    "bgThreshold": 14
+  },
+  "about": [
+    {
+      "message": "Building CoDraft+ multi-model edge SLM collaboration & MCP context sync",
+      "date": "today"
+    },
+    {
+      "message": "Researching continual learning (EvoLLM) & GPS-denied VIO drone navigation",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped AetherGCS cockpit & published CoDraft+ / EvoLLM preprints",
+      "date": "last month"
+    },
+    {
+      "message": "Started B.Tech CSE at AKGEC & autonomous robotics",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "PyTorch",
+    "OpenCV",
+    "NumPy",
+    "ROS 2",
+    "PX4",
+    "FastAPI",
+    "React",
+    "Tailwind CSS",
+    "SQLite",
+    "Docker",
+    "Ubuntu",
+    "NVIDIA Jetson",
+    "Raspberry Pi",
+    "n8n"
+  ],
+  "projects": [
+    {
+      "name": "codraft-plus",
+      "url": "https://github.com/satyamsrj/codraft-plus",
+      "description": "Adaptive multi-model collaboration for sub-50M edge SLMs via a shared canonical workspace.",
+      "language": "Python",
+      "tags": ["Edge-AI", "SLM", "SQLite"]
+    },
+    {
+      "name": "evollm",
+      "url": "https://github.com/satyamsrj/evollm",
+      "description": "Evidence-gated weight-only continual learning from independent conversations.",
+      "language": "Python",
+      "tags": ["Continual-Learning", "LLM", "Research"]
+    },
+    {
+      "name": "AERIXIS-DRONE-AUTOMATION-SOFTWARE-",
+      "url": "https://github.com/satyamsrj/AERIXIS-DRONE-AUTOMATION-SOFTWARE-",
+      "description": "Autonomous indoor drone GCS with WebSocket control, optical flow, and MJPEG streaming.",
+      "language": "Python",
+      "tags": ["PX4", "FastAPI", "React"]
+    },
+    {
+      "name": "ASTRA_AIR_MOUSE_",
+      "url": "https://github.com/satyamsrj/ASTRA_AIR_MOUSE_",
+      "description": "Real-time low-latency manual control and local Cartesian position-hold stack for PX4/Jetson.",
+      "language": "Python",
+      "tags": ["Jetson", "MAVLink", "Robotics"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/satyamsrj"
+    },
+    {
+      "label": "ORCID",
+      "icon": "orcid",
+      "url": "https://orcid.org/0009-0001-6487-5178"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/satyam-saroj-1895073a9/"
+    },
+    {
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:sarojsatyam150@gmail.com"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
