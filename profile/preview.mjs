@@ -66,7 +66,7 @@ const server = http.createServer(async (req, res) => {
     .toolbar { max-width: 1850px; margin: 0 auto 18px; display: flex; gap: 10px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
     .grid { max-width: 1850px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; }
     button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; border-radius: 6px; padding: 7px 14px; cursor: pointer; font-size: 13px; }
-    button.active { background: #e1141a; border-color: #ff5a5e; color: #ffffff; }
+    button.active { background: #2A8580; border-color: #6ED4C8; color: #ffffff; }
   </style>
 </head>
 <body>

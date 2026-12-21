@@ -16,19 +16,19 @@
       * { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
     }
   </style>
-  <rect x="1" y="1" width="294" height="82" rx="8" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
+  <rect x="1" y="1" width="294" height="82" rx="8" fill="#0B1418" stroke="#1B2F36" stroke-width="2"/>
   <g class="link-inner" style="animation-delay:0.20s">
-    <rect x="18" y="18" width="48" height="48" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1.5"/>
+    <rect x="18" y="18" width="48" height="48" rx="6" fill="#132228" stroke="#1B2F36" stroke-width="1.5"/>
 <g transform="translate(29, 29) scale(1.0833333333333333)">
-    <g fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#6ED4C8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <rect x="3" y="3" width="18" height="18" rx="3"/>
       <line x1="8" y1="11" x2="8" y2="16.5"/>
-      <circle cx="8" cy="8" r="0.6" fill="#FF5A5E"/>
+      <circle cx="8" cy="8" r="0.6" fill="#6ED4C8"/>
       <path d="M12 16.5v-5.5m0 2c0-1.5 1.2-2.2 2.4-2.2s2.1.8 2.1 2.3v3.4"/>
     </g>
   </g>
-    <text x="82" y="48" font-size="16" font-weight="700" fill="#FBF3EC">LinkedIn</text>
-    <rect x="252" y="34" width="16" height="16" rx="3" fill="#5A0D12"/>
-    <text x="260" y="46" font-size="12" text-anchor="middle" fill="#FBF3EC">↗</text>
+    <text x="82" y="48" font-size="16" font-weight="700" fill="#EBF4F3">LinkedIn</text>
+    <rect x="252" y="34" width="16" height="16" rx="3" fill="#174649"/>
+    <text x="260" y="46" font-size="12" text-anchor="middle" fill="#EBF4F3">↗</text>
   </g>
 </svg>

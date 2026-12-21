@@ -20,13 +20,13 @@ const CARDS_DIR = path.resolve('profile/cards');
 const README_PATH = path.resolve('README.md');
 
 const PHOTO_SHADES = {
-  light: ['#4D0508', '#75080D', '#9A0B10', '#C21016', '#E1141A', '#EE5C58', '#F6A69E'],
-  dark: ['#4A0A0E', '#750E14', '#9A1218', '#C4161D', '#E1141A', '#FF5A5E', '#FFA8AA']
+  light: ['#0A3336', '#114A4D', '#1B6666', '#2A8580', '#4DA39D', '#80C2BC', '#B5DFDA'],
+  dark: ['#12363A', '#1A5256', '#237072', '#30908C', '#4AB3AB', '#7FD4CA', '#B8ECE4']
 };
 
 const LANG_PALETTE = {
-  light: ['#E1141A', '#9A0B10', '#D97706', '#F08A80', '#7A5E5A', '#C89B96'],
-  dark: ['#FF5A5E', '#E1141A', '#F59E0B', '#F08A80', '#9A1218', '#A98F8B']
+  light: ['#1F7A75', '#3B6EA5', '#6E5FA8', '#528F6E', '#C48A3A', '#7A9096'],
+  dark: ['#56C8BC', '#6BA4E0', '#9A8CE0', '#77C298', '#E0AA58', '#8AA3A8']
 };
 
 async function loadGithubData(username) {
@@ -139,7 +139,7 @@ async function renderHeaderCard(config, photoGrid, mode, theme) {
   const ny0 = 56;
   const rng = createRng(`header-name-${config.name}`);
   const litColor = theme.squares[4];
-  const sweepColor = mode === 'dark' ? '#FFD7D7' : '#FF7B7E';
+  const sweepColor = mode === 'dark' ? '#CCF6F0' : '#43A39C';
 
   parts.push(`  <g aria-label="${escXml(config.name)} pixel matrix">`);
   for (let r = 0; r < totalRows; r++) {
@@ -671,8 +671,8 @@ async function renderStreakCard(data, mode, theme) {
   const pitch = 15.5;
   const sq = 12;
   const longest = cal.longestStreak || { count: 0, start: null, end: null };
-  const streakGlow = mode === 'dark' ? '#FFD7D7' : '#9A0B10';
-  const streakCore = mode === 'dark' ? '#FF5A5E' : '#E1141A';
+  const streakGlow = mode === 'dark' ? '#CCF6F0' : '#0D4747';
+  const streakCore = mode === 'dark' ? '#6ED4C8' : '#2A8580';
 
   let streakDayIndex = 0;
   weeks.forEach((week, wi) => {
