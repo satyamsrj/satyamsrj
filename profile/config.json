@@ -5,13 +5,9 @@
   "location": "Ghaziabad, India",
   "photo": {
     "path": "profile/photo.jpg",
-    "crop": {
-      "left": 310,
-      "top": 80,
-      "width": 400,
-      "height": 400
-    },
-    "bgThreshold": 14
+    "crop": null,
+    "fit": "contain",
+    "bgThreshold": -1
   },
   "about": [
     {

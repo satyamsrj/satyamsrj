@@ -16,6 +16,7 @@ import { textToPixelMask } from './lib/pixel-font.mjs';
 
 const CONFIG_PATH = path.resolve('profile/config.json');
 const DATA_PATH = path.resolve('profile/data/github.json');
+const PHOTO_GRID_PATH = path.resolve('profile/photo-grid.json');
 const CARDS_DIR = path.resolve('profile/cards');
 const README_PATH = path.resolve('README.md');
 
@@ -39,8 +40,16 @@ async function loadGithubData(username) {
 
 async function computePhotoGrid(photoConfig) {
   const photoPath = path.resolve(photoConfig.path);
+  if (!existsSync(photoPath)) {
+    if (existsSync(PHOTO_GRID_PATH)) {
+      return JSON.parse(await readFile(PHOTO_GRID_PATH, 'utf8'));
+    }
+    throw new Error(`Missing both ${photoConfig.path} and profile/photo-grid.json`);
+  }
+
   const crop = photoConfig.crop;
   const threshold = photoConfig.bgThreshold ?? 14;
+  const fit = photoConfig.fit || 'cover';
   const gridSize = 40;
 
   let pipeline = sharp(photoPath);
@@ -53,25 +62,57 @@ async function computePhotoGrid(photoConfig) {
     });
   }
 
-  const { data } = await pipeline
-    .resize(gridSize, gridSize, { kernel: 'lanczos3' })
-    .grayscale()
-    .raw()
-    .toBuffer({ resolveWithObject: true });
-
-  // Flood-fill background from the outer perimeter so dark interior facial features stay foreground
+  let data;
   const isBg = new Uint8Array(gridSize * gridSize);
-  const queue = [];
-  for (let i = 0; i < gridSize; i++) {
-    queue.push([i, 0], [i, gridSize - 1], [0, i], [gridSize - 1, i]);
-  }
-  while (queue.length > 0) {
-    const [x, y] = queue.pop();
-    if (x < 0 || x >= gridSize || y < 0 || y >= gridSize) continue;
-    const idx = y * gridSize + x;
-    if (isBg[idx] || data[idx] > threshold) continue;
-    isBg[idx] = 1;
-    queue.push([x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]);
+
+  if (fit === 'contain') {
+    const meta = await pipeline.metadata();
+    const srcW = crop ? crop.width : meta.width;
+    const srcH = crop ? crop.height : meta.height;
+    const scale = Math.min(gridSize / srcW, gridSize / srcH);
+    const drawW = Math.max(1, Math.round(srcW * scale));
+    const drawH = Math.max(1, Math.round(srcH * scale));
+    const offX = Math.floor((gridSize - drawW) / 2);
+    const offY = Math.floor((gridSize - drawH) / 2);
+
+    const { data: resized } = await pipeline
+      .resize(drawW, drawH, { kernel: 'lanczos3' })
+      .grayscale()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+
+    data = new Uint8Array(gridSize * gridSize);
+    isBg.fill(1);
+    for (let y = 0; y < drawH; y++) {
+      for (let x = 0; x < drawW; x++) {
+        const dstIdx = (offY + y) * gridSize + (offX + x);
+        data[dstIdx] = resized[y * drawW + x];
+        isBg[dstIdx] = 0;
+      }
+    }
+  } else {
+    const res = await pipeline
+      .resize(gridSize, gridSize, { kernel: 'lanczos3' })
+      .grayscale()
+      .raw()
+      .toBuffer({ resolveWithObject: true });
+    data = res.data;
+
+    if (threshold >= 0) {
+      // Flood-fill background from the outer perimeter so dark interior facial features stay foreground
+      const queue = [];
+      for (let i = 0; i < gridSize; i++) {
+        queue.push([i, 0], [i, gridSize - 1], [0, i], [gridSize - 1, i]);
+      }
+      while (queue.length > 0) {
+        const [x, y] = queue.pop();
+        if (x < 0 || x >= gridSize || y < 0 || y >= gridSize) continue;
+        const idx = y * gridSize + x;
+        if (isBg[idx] || data[idx] > threshold) continue;
+        isBg[idx] = 1;
+        queue.push([x + 1, y], [x - 1, y], [x, y + 1], [x, y - 1]);
+      }
+    }
   }
 
   const fgValues = [];
@@ -99,6 +140,7 @@ async function computePhotoGrid(photoConfig) {
     }
     grid.push(row);
   }
+  await writeFile(PHOTO_GRID_PATH, JSON.stringify(grid) + '\n', 'utf8');
   return grid;
 }
 
