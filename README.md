@@ -2,7 +2,7 @@
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="SATYAM — Edge AI Researcher &amp; Autonomous Drone Systems Engineer (Ghaziabad, India)" src="profile/cards/header-light.svg" width="100%" />
+  <img alt="SATYAM — Robotics &amp; Autonomous Drone Systems Engineer (Ghaziabad, India)" src="profile/cards/header-light.svg" width="100%" />
 </picture>
 </p>
 
@@ -18,7 +18,7 @@
   <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg" />
-  <img alt="Tech Stack: Python, C++, PyTorch, OpenCV, NumPy, ROS 2, PX4, FastAPI, React, Tailwind CSS, SQLite, Docker, Ubuntu, NVIDIA Jetson, Raspberry Pi, n8n" src="profile/cards/stack-light.svg" width="100%" />
+  <img alt="Tech Stack: Python, C++, Embedded C, PyTorch, OpenCV, NumPy, CMake, SQLite, ROS 2, PX4, MAVLink, Arduino IDE, PlatformIO, NVIDIA Jetson, Raspberry Pi, Ubuntu, DVC, MLflow, Docker, Kubernetes, GitHub Actions, FastAPI, React, n8n" src="profile/cards/stack-light.svg" width="100%" />
 </picture>
 </p>
 

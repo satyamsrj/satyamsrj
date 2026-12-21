@@ -3,10 +3,20 @@ import * as si from 'simple-icons';
 const STACK_SIMPLE_ICONS = {
   'python': si.siPython,
   'c++': si.siCplusplus,
+  'c': si.siC,
+  'embedded c': si.siC,
   'pytorch': si.siPytorch,
   'opencv': si.siOpencv,
   'numpy': si.siNumpy,
+  'cmake': si.siCmake,
   'ros 2': si.siRos,
+  'arduino': si.siArduino,
+  'arduino ide': si.siArduino,
+  'platformio': si.siPlatformio,
+  'dvc': si.siDvc,
+  'mlflow': si.siMlflow,
+  'kubernetes': si.siKubernetes,
+  'github actions': si.siGithubactions,
   'fastapi': si.siFastapi,
   'react': si.siReact,
   'tailwind css': si.siTailwindcss,
@@ -31,6 +41,16 @@ const LINE_ICONS = {
       <circle cx="18.5" cy="5.5" r="3"/>
       <circle cx="5.5" cy="18.5" r="3"/>
       <circle cx="18.5" cy="18.5" r="3"/>
+    </g>
+  `,
+  // MAVLink telemetry link / waypoint signal line icon (24x24 viewBox)
+  'mavlink': (color) => `
+    <g fill="none" stroke="${color}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3.5" y="14.5" width="5" height="5" rx="1"/>
+      <rect x="15.5" y="4.5" width="5" height="5" rx="1"/>
+      <path d="M8.5 15.5L15.5 8.5"/>
+      <path d="M7 10a6.5 6.5 0 0 1 7-3"/>
+      <path d="M4.5 7.5a10 10 0 0 1 10-4"/>
     </g>
   `,
   // LinkedIn rounded-square "in" line icon (24x24 viewBox)
