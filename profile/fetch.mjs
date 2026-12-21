@@ -34,7 +34,7 @@ const USER_QUERY = `
       issues(states: [OPEN, CLOSED]) {
         totalCount
       }
-      repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+      repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: { field: PUSHED_AT, direction: DESC }) {
         totalCount
         pageInfo {
           hasNextPage
@@ -43,6 +43,22 @@ const USER_QUERY = `
         nodes {
           name
           stargazerCount
+          defaultBranchRef {
+            target {
+              ... on Commit {
+                history(first: 10) {
+                  nodes {
+                    oid
+                    messageHeadline
+                    committedDate
+                    author {
+                      name
+                    }
+                  }
+                }
+              }
+            }
+          }
           languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
             edges {
               size
@@ -206,6 +222,27 @@ async function main() {
   }
 
   const languages = [...languageTotals.values()].sort((a, b) => b.size - a.size);
+  const recentCommits = [];
+  for (const repo of user.repositories.nodes || []) {
+    const historyNodes = repo.defaultBranchRef?.target?.history?.nodes || [];
+    for (const c of historyNodes) {
+      if (!c?.oid || !c?.messageHeadline) continue;
+      if (
+        c.author?.name === 'github-actions[bot]' ||
+        c.messageHeadline.startsWith('chore: update profile cards')
+      ) {
+        continue;
+      }
+      recentCommits.push({
+        sha: c.oid.slice(0, 7),
+        repo: repo.name,
+        message: c.messageHeadline,
+        date: c.committedDate
+      });
+    }
+  }
+  recentCommits.sort((a, b) => new Date(b.date) - new Date(a.date));
+
   const calendar = user.contributionsCollection.contributionCalendar;
   const days = (calendar.weeks || []).flatMap((w) => w.contributionDays || []);
   const streaks = computeStreaks(days);
@@ -234,6 +271,7 @@ async function main() {
       followers: user.followers?.totalCount || 0
     },
     languages,
+    recentCommits: recentCommits.slice(0, 6),
     calendar: {
       totalContributions: calendar.totalContributions || 0,
       weeks: calendar.weeks || [],

@@ -233,10 +233,38 @@ async function renderHeaderCard(config, photoGrid, mode, theme) {
   });
 }
 
-async function renderAboutCard(config, mode, theme) {
+function formatRelativeDate(isoDate, refIso) {
+  if (!isoDate) return '';
+  const commitMs = new Date(isoDate).getTime();
+  const refMs = refIso ? new Date(refIso).getTime() : Date.now();
+  if (Number.isNaN(commitMs) || Number.isNaN(refMs)) return String(isoDate).slice(0, 10);
+  const diffDays = Math.max(0, Math.floor((refMs - commitMs) / 86400000));
+  if (diffDays === 0) return 'today';
+  if (diffDays === 1) return '1d ago';
+  if (diffDays < 7) return `${diffDays}d ago`;
+  if (diffDays < 30) return `${Math.floor(diffDays / 7)}w ago`;
+  return String(isoDate).slice(0, 10);
+}
+
+async function renderAboutCard(config, data, mode, theme) {
   const width = 1280;
   const height = 272;
-  const titleText = '// ABOUT — git log --graph';
+  const hasLiveCommits = Array.isArray(data?.recentCommits) && data.recentCommits.length > 0;
+  const items = hasLiveCommits
+    ? data.recentCommits.slice(0, 4).map((c) => ({
+        hash: c.sha.slice(0, 7),
+        message: `[${c.repo}] ${c.message}`,
+        date: formatRelativeDate(c.date, data.fetchedAt)
+      }))
+    : config.about.slice(0, 4).map((item) => ({
+        hash: shortHash(`${item.message}|${item.date}`),
+        message: item.message,
+        date: item.date
+      }));
+
+  const titleText = hasLiveCommits
+    ? '// ABOUT — git log --graph (live)'
+    : '// ABOUT — git log --graph';
   const branchText = '(HEAD -> main)';
   const parts = [];
   let regularChars = titleText + branchText;
@@ -250,16 +278,16 @@ async function renderAboutCard(config, mode, theme) {
   const lineX = 56;
   const startY = 78;
   const rowStep = 46;
-  const endY = startY + (config.about.length - 1) * rowStep;
-  const lineLen = endY - startY;
+  const endY = startY + Math.max(0, items.length - 1) * rowStep;
+  const lineLen = Math.max(1, endY - startY);
 
   parts.push(
     `  <line class="branch-line" x1="${lineX}" y1="${startY}" x2="${lineX}" y2="${endY}" stroke="${theme.squares[2]}" stroke-width="3" stroke-dasharray="${lineLen}" stroke-dashoffset="0"/>`
   );
 
-  config.about.forEach((item, i) => {
+  items.forEach((item, i) => {
     const y = startY + i * rowStep;
-    const hash = shortHash(`${item.message}|${item.date}`);
+    const hash = item.hash;
     const delay = (i * 0.28).toFixed(2);
     const nodeFill = i === 0 ? theme.squares[4] : theme.squares[2];
     const hashColor = theme.squares[mode === 'dark' ? 4 : 3];
@@ -1078,7 +1106,7 @@ async function main() {
 
     renderTasks.push(
       writeCard('header', renderHeaderCard(config, photoGrid, mode, theme)),
-      writeCard('about', renderAboutCard(config, mode, theme)),
+      writeCard('about', renderAboutCard(config, data, mode, theme)),
       writeCard('stack', renderStackCard(config, mode, theme)),
       writeCard('stats', renderStatsCard(data, mode, theme)),
       writeCard('languages', renderLanguagesCard(data, mode, theme)),
