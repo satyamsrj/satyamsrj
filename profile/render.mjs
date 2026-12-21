@@ -367,12 +367,14 @@ async function renderStackCard(config, mode, theme) {
 
   const iconColor = mode === 'dark' ? theme.squares[4] : theme.squares[3];
 
+  const totalTools = config.stack.length;
   config.stack.forEach((tool, idx) => {
     const r = Math.floor(idx / cols);
     const c = idx % cols;
     const x = xStart + c * (tile + gap);
     const y = yStart + r * (tile + gap);
-    const delay = (idx * 0.08).toFixed(2);
+    const delay = (idx * (1.8 / Math.max(1, totalTools - 1))).toFixed(2);
+    const labelSize = tool.length > 13 ? 10.8 : 12;
     regularChars += tool;
 
     parts.push(`  <g class="stack-tile" style="animation-delay:${delay}s">`);
@@ -380,7 +382,7 @@ async function renderStackCard(config, mode, theme) {
       `    <rect x="${x}" y="${y}" width="${tile}" height="${tile}" rx="6" fill="${theme.squares[0]}" stroke="${theme.border}" stroke-width="1.5"/>`,
       `    <rect x="${x + 10}" y="${y + 10}" width="6" height="6" rx="1" fill="${theme.squares[2]}"/>`,
       renderIconSvg(tool, { x: x + (tile - 40) / 2, y: y + 26, size: 40, color: iconColor }),
-      `    <text x="${x + tile / 2}" y="${y + 102}" font-size="12" text-anchor="middle" fill="${theme.text}">${escXml(tool)}</text>`
+      `    <text x="${x + tile / 2}" y="${y + 102}" font-size="${labelSize}" text-anchor="middle" fill="${theme.text}">${escXml(tool)}</text>`
     );
     parts.push(`  </g>`);
   });
