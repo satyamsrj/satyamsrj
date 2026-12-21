@@ -46,6 +46,7 @@ const USER_QUERY = `
         }
         nodes {
           name
+          isPrivate
           stargazerCount
           defaultBranchRef {
             target {
@@ -88,6 +89,7 @@ const REPOS_PAGE_QUERY = `
         }
         nodes {
           name
+          isPrivate
           stargazerCount
           languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
             edges {
@@ -244,6 +246,7 @@ async function main() {
   const languages = [...languageTotals.values()].sort((a, b) => b.size - a.size);
   const recentCommits = [];
   for (const repo of user.repositories.nodes || []) {
+    if (repo.isPrivate) continue;
     const historyNodes = repo.defaultBranchRef?.target?.history?.nodes || [];
     for (const c of historyNodes) {
       if (!c?.oid || !c?.messageHeadline) continue;
