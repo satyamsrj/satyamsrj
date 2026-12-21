@@ -13,6 +13,7 @@ const USER_QUERY = `
         totalCount
       }
       contributionsCollection {
+        contributionYears
         totalCommitContributions
         totalPullRequestContributions
         totalIssueContributions
@@ -34,7 +35,10 @@ const USER_QUERY = `
       issues(states: [OPEN, CLOSED]) {
         totalCount
       }
-      repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, orderBy: { field: PUSHED_AT, direction: DESC }) {
+      allRepositories: repositories(first: 1, ownerAffiliations: OWNER) {
+        totalCount
+      }
+      repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: { field: PUSHED_AT, direction: DESC }) {
         totalCount
         pageInfo {
           hasNextPage
@@ -77,7 +81,7 @@ const USER_QUERY = `
 const REPOS_PAGE_QUERY = `
   query($login: String!, $cursor: String!) {
     user(login: $login) {
-      repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+      repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false) {
         pageInfo {
           hasNextPage
           endCursor
@@ -95,6 +99,17 @@ const REPOS_PAGE_QUERY = `
             }
           }
         }
+      }
+    }
+  }
+`;
+
+const YEAR_COMMITS_QUERY = `
+  query($login: String!, $from: DateTime!, $to: DateTime!) {
+    user(login: $login) {
+      contributionsCollection(from: $from, to: $to) {
+        totalCommitContributions
+        restrictedContributionsCount
       }
     }
   }
@@ -252,9 +267,23 @@ async function main() {
   const days = (calendar.weeks || []).flatMap((w) => w.contributionDays || []);
   const streaks = computeStreaks(days);
 
-  const commits =
-    (user.contributionsCollection.totalCommitContributions || 0) +
-    (user.contributionsCollection.restrictedContributionsCount || 0);
+  const years = user.contributionsCollection.contributionYears || [];
+  let commits = 0;
+  if (years.length > 0) {
+    for (const year of years) {
+      const yData = await graphqlRequest(token, YEAR_COMMITS_QUERY, {
+        login,
+        from: `${year}-01-01T00:00:00Z`,
+        to: `${year}-12-31T23:59:59Z`
+      });
+      const col = yData.user?.contributionsCollection;
+      commits += (col?.totalCommitContributions || 0) + (col?.restrictedContributionsCount || 0);
+    }
+  } else {
+    commits =
+      (user.contributionsCollection.totalCommitContributions || 0) +
+      (user.contributionsCollection.restrictedContributionsCount || 0);
+  }
   const prs = Math.max(
     user.contributionsCollection.totalPullRequestContributions || 0,
     user.pullRequests?.totalCount || 0
@@ -272,7 +301,7 @@ async function main() {
       prs,
       issues,
       stars,
-      repos: user.repositories.totalCount || repoNodes.length,
+      repos: user.allRepositories?.totalCount || user.repositories.totalCount || repoNodes.length,
       followers: user.followers?.totalCount || 0
     },
     languages,
