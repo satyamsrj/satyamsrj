@@ -208,15 +208,20 @@ async function main() {
   const languageTotals = new Map();
   for (const repo of repoNodes) {
     stars += repo.stargazerCount || 0;
-    for (const edge of repo.languages?.edges || []) {
+    const edges = repo.languages?.edges || [];
+    const repoLangTotal = edges.reduce((sum, e) => sum + (e.size || 0), 0);
+    if (repoLangTotal <= 0) continue;
+
+    // Equal per-repo weighting so one repo with vendored C/SDK files does not skew the profile
+    for (const edge of edges) {
       const langName = edge.node?.name;
-      if (!langName) continue;
+      if (!langName || !edge.size) continue;
       const prev = languageTotals.get(langName) || {
         name: langName,
         color: edge.node.color || null,
         size: 0
       };
-      prev.size += edge.size || 0;
+      prev.size += (edge.size / repoLangTotal) * 10000;
       languageTotals.set(langName, prev);
     }
   }
