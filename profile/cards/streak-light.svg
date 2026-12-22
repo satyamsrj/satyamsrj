@@ -399,6 +399,7 @@
   <rect class="cal-day" x="826.5" y="171.0" width="12" height="12" rx="2" fill="#E2ECEA" style="animation-delay:0.92s"/>
   <rect class="cal-day" x="842.0" y="78.0" width="12" height="12" rx="2" fill="#B7D9D4" style="animation-delay:0.94s"/>
   <rect class="cal-day" x="842.0" y="93.5" width="12" height="12" rx="2" fill="#115959" style="animation-delay:0.94s"/>
+  <rect class="cal-day" x="842.0" y="109.0" width="12" height="12" rx="2" fill="#E2ECEA" style="animation-delay:0.94s"/>
   <text x="36" y="210" font-size="11" fill="#527178">Less</text>
   <rect x="70" y="200" width="12" height="12" rx="2" fill="#E2ECEA"/>
   <rect x="86" y="200" width="12" height="12" rx="2" fill="#B7D9D4"/>
@@ -412,7 +413,7 @@
     <rect x="886" y="66" width="358" height="58" rx="6" fill="#E2ECEA" stroke="#D3E2DF" stroke-width="1.5"/>
     <rect x="898" y="82" width="8" height="26" rx="2" fill="#2A8580"/>
     <text x="916" y="90" font-size="12" fill="#527178">Total Contributions</text>
-    <text x="916" y="111" font-size="11" fill="#527178">2025-12-21 → 2026-12-21</text>
+    <text x="916" y="111" font-size="11" fill="#527178">2025-12-21 → 2026-12-22</text>
     <text x="1228" y="102" font-size="19" font-weight="700" text-anchor="end" fill="#0F2428">697</text>
   </g>
   <g class="streak-box" style="animation-delay:0.35s">
