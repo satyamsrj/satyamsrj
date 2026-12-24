@@ -31,24 +31,24 @@
     <text x="84" y="83" font-size="13.5" fill="#2A8580">b0b3eb5</text>
     <text x="150" y="83" font-size="13" font-weight="700" fill="#2A8580">(HEAD -&gt; main)</text>
     <text x="278" y="83" font-size="13.5" fill="#0F2428">[offgrid-gcs] Restructure repo layout and add GPS-denied GCS phases 1-8</text>
-    <text x="1244" y="83" font-size="12.5" text-anchor="end" fill="#527178">today</text>
+    <text x="1244" y="83" font-size="12.5" text-anchor="end" fill="#527178">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.28s">
     <rect x="49" y="117" width="14" height="14" rx="2.5" fill="#6FB4AC" stroke="#F4F8F7" stroke-width="2"/>
     <text x="84" y="129" font-size="13.5" fill="#2A8580">b1c7938</text>
     <text x="152" y="129" font-size="13.5" fill="#0F2428">[offgrid-gcs] OffGrid GCS: refine Dark chalk and Light soft-stone palettes across U…</text>
-    <text x="1244" y="129" font-size="12.5" text-anchor="end" fill="#527178">today</text>
+    <text x="1244" y="129" font-size="12.5" text-anchor="end" fill="#527178">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.56s">
     <rect x="49" y="163" width="14" height="14" rx="2.5" fill="#6FB4AC" stroke="#F4F8F7" stroke-width="2"/>
     <text x="84" y="175" font-size="13.5" fill="#2A8580">c0fb190</text>
     <text x="152" y="175" font-size="13.5" fill="#0F2428">[offgrid-gcs] OffGrid GCS: dual Dark (Black/White/Orange) and Light (Teal/White/Cha…</text>
-    <text x="1244" y="175" font-size="12.5" text-anchor="end" fill="#527178">today</text>
+    <text x="1244" y="175" font-size="12.5" text-anchor="end" fill="#527178">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.84s">
     <rect x="49" y="209" width="14" height="14" rx="2.5" fill="#6FB4AC" stroke="#F4F8F7" stroke-width="2"/>
     <text x="84" y="221" font-size="13.5" fill="#2A8580">7ae2380</text>
     <text x="152" y="221" font-size="13.5" fill="#0F2428">[satyamsrj] feat: use full new photo locally without pushing photo.jpg to GitHub</text>
-    <text x="1244" y="221" font-size="12.5" text-anchor="end" fill="#527178">1d ago</text>
+    <text x="1244" y="221" font-size="12.5" text-anchor="end" fill="#527178">2d ago</text>
   </g>
 </svg>
