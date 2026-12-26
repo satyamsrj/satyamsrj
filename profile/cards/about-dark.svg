@@ -31,24 +31,24 @@
     <text x="84" y="83" font-size="13.5" fill="#6ED4C8">ff93c70</text>
     <text x="150" y="83" font-size="13" font-weight="700" fill="#38A39B">(HEAD -&gt; main)</text>
     <text x="278" y="83" font-size="13.5" fill="#EBF4F3">[codraft-plus] Merge pull request #1 from satyamsrj/fix/claim-scoring-and-verificat…</text>
-    <text x="1244" y="83" font-size="12.5" text-anchor="end" fill="#86A6AB">today</text>
+    <text x="1244" y="83" font-size="12.5" text-anchor="end" fill="#86A6AB">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.28s">
     <rect x="49" y="117" width="14" height="14" rx="2.5" fill="#1E6F6E" stroke="#0B1418" stroke-width="2"/>
     <text x="84" y="129" font-size="13.5" fill="#6ED4C8">7138aad</text>
     <text x="152" y="129" font-size="13.5" fill="#EBF4F3">[codraft-plus] fix(patcher): recover multi-line JSON with raw line breaks</text>
-    <text x="1244" y="129" font-size="12.5" text-anchor="end" fill="#86A6AB">today</text>
+    <text x="1244" y="129" font-size="12.5" text-anchor="end" fill="#86A6AB">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.56s">
     <rect x="49" y="163" width="14" height="14" rx="2.5" fill="#1E6F6E" stroke="#0B1418" stroke-width="2"/>
     <text x="84" y="175" font-size="13.5" fill="#6ED4C8">b96464e</text>
     <text x="152" y="175" font-size="13.5" fill="#EBF4F3">[codraft-plus] fix: protect saved sessions and let ask choose models and server</text>
-    <text x="1244" y="175" font-size="12.5" text-anchor="end" fill="#86A6AB">today</text>
+    <text x="1244" y="175" font-size="12.5" text-anchor="end" fill="#86A6AB">1d ago</text>
   </g>
   <g class="commit-row" style="animation-delay:0.84s">
     <rect x="49" y="209" width="14" height="14" rx="2.5" fill="#1E6F6E" stroke="#0B1418" stroke-width="2"/>
     <text x="84" y="221" font-size="13.5" fill="#6ED4C8">b3d5478</text>
     <text x="152" y="221" font-size="13.5" fill="#EBF4F3">[codraft-plus] fix(figures): support any CPU thread count and faster GPUs</text>
-    <text x="1244" y="221" font-size="12.5" text-anchor="end" fill="#86A6AB">today</text>
+    <text x="1244" y="221" font-size="12.5" text-anchor="end" fill="#86A6AB">1d ago</text>
   </g>
 </svg>
