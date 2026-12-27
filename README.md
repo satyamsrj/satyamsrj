@@ -36,7 +36,7 @@
   Peer-to-peer ML swarm &amp; local cluster for collaborative, fault-tolerant model training across heterogeneous laptops over Wi-Fi, 5G hotspots, or USB-LAN with zero central parameter server.
 
 - 🔹 **criticode** *(Private · Python · GPL-3.0)*  
-  *Private repository — details available on request.*
+  Verification and code-audit harness for AI coding agents that enforces evidence-backed checks rather than trusting self-declared task completion.
 
 ---
 
