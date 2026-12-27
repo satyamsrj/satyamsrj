@@ -35,8 +35,8 @@
 - 🔹 **[Decentralized-model-training](https://github.com/satyamsrj/Decentralized-model-training)** *(Python · Apache-2.0)*  
   Peer-to-peer ML swarm &amp; local cluster for collaborative, fault-tolerant model training across heterogeneous laptops over Wi-Fi, 5G hotspots, or USB-LAN with zero central parameter server.
 
-- 🔹 **criticode** *(Private · Python · GPL-3.0)*  
-  Verification and code-audit harness for AI coding agents that enforces evidence-backed checks rather than trusting self-declared task completion.
+- 🔹 **criticode** *(Private · Python)*  
+  Deterministic, LLM-free requirement-aware auditing for Python projects—links YAML/JSON requirements (`REQ-*`) to code and tests, runs structural, traceability, stub-detection, and `pytest` line-execution checks with SQLite evidence tracking, exposed via Python API, CLI, and `criticode-mcp` MCP server.
 
 ---
 
