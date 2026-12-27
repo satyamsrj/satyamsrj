@@ -1167,10 +1167,12 @@ async function main() {
   }
 
   await Promise.all(renderTasks);
-  await writeFile(README_PATH, buildReadme(config), 'utf8');
+  if (process.argv.includes('--write-readme')) {
+    await writeFile(README_PATH, buildReadme(config), 'utf8');
+  }
 
   console.log(
-    `Rendered ${renderTasks.length} SVG cards into profile/cards/ (${data.isSample ? 'sample data' : 'live GitHub data'}) and updated README.md.`
+    `Rendered ${renderTasks.length} SVG cards into profile/cards/ (${data.isSample ? 'sample data' : 'live GitHub data'}).`
   );
 }
 
