@@ -23,9 +23,11 @@
 
 # 🚀 Featured Work
 
-🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** — Off-grid Ground Control Station with GPS mission planning, survey grids, geofencing, and 3D LiDAR/map viewport  
-🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** — Adaptive multi-model collaboration for sub-50M edge SLMs via a shared canonical workspace  
-🔹 **[evollm](https://github.com/satyamsrj/evollm)** — Evidence-gated weight-only continual learning from independent conversations  
+🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** — Resource-aware framework for local collaboration between heterogeneous LLMs (`Python`, MPL-2.0)  
+🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** — GPS-denied navigation using LiDAR &amp; Off-grid Ground Control Station — NIDAR 2026 project  
+🔹 **[evollm](https://github.com/satyamsrj/evollm)** — Experimental continual-learning framework enabling LLMs to evolve neural weights through conversations (`Python`, MIT)  
+🔹 **[Decentralized-model-training](https://github.com/satyamsrj/Decentralized-model-training)** — Decentralized ML model training pipeline (`Python`, Apache-2.0)  
+🔹 **criticode** *(Private)* — Python *(GPL-3.0)*  
 
 ---
 
