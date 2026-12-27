@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Satyam</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Robotics+%26+Drone+Engineer;Autonomous+UAV+%26+VIO+Systems+Builder;Embedded+C+%2F+PX4+%2F+ROS+2+Developer;MLOps+%26+Edge+AI+Systems+Builder;Python+%26+C%2B%2B+Systems+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Robotics+%26+Drone+Engineer;AI%2C+Agents+%26+RAG+Systems+Builder;Autonomous+UAV+%26+PX4+%2F+ROS+2+Developer;MLOps+%26+Edge+SLM+Engineer;Python+%26+C%2B%2B+Systems+Developer" alt="Typing SVG" />
 </p>
 
 <h3 align="center">
-🚀 B.Tech CSE Student | 🤖 Robotics &amp; Drone Engineer | 🛸 PX4 &amp; ROS 2 Systems Builder | ⚙️ MLOps &amp; Embedded Developer
+🚀 B.Tech CSE Student | 🤖 Robotics &amp; Drone Engineer | 🧠 AI, Agents &amp; RAG Builder | ⚙️ MLOps &amp; Embedded Developer
 </h3>
 
 ---
@@ -13,10 +13,10 @@
 # 🧠 About Me
 
 - 🔭 Working on **<a href="https://github.com/satyamsrj/offgrid-gcs">OffGrid GCS</a>** &amp; **<a href="https://github.com/satyamsrj/codraft-plus">CoDraft+</a>**
-- 🚀 Building **Autonomous UAV Ground Control Stations, Embedded Firmware &amp; Continual Learning SLMs (<a href="https://github.com/satyamsrj/evollm">EvoLLM</a>)**
+- 🚀 Building **Autonomous UAV Systems, Multi-Agent RAG Pipelines &amp; Continual Learning SLMs (<a href="https://github.com/satyamsrj/evollm">EvoLLM</a>)**
 - 🤝 Open to **Open Source &amp; Robotics / AI Collaborations**
-- 🌱 Currently learning **System Design, MLOps &amp; ROS 2**
-- 💬 Ask me about **Robotics, PX4/ArduPilot, Embedded C, Python &amp; MLOps**
+- 🌱 Currently learning **System Design, Agentic RAG, MLOps &amp; ROS 2**
+- 💬 Ask me about **Robotics, PX4/ArduPilot, AI/RAG, Embedded C, Python &amp; MLOps**
 - ⚡ **Build fast. Learn faster. Improve forever.**
 
 ---
@@ -54,7 +54,37 @@
 
 ---
 
-# 🌐 Software, AI &amp; MLOps
+# 🤖 AI, LLMs, Agents &amp; RAG
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
+<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
+<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/vLLM-1E3A8A?style=for-the-badge&logo=vllm&logoColor=white" alt="vLLM"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-121212?style=for-the-badge&logo=langgraph&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge&logo=crewai&logoColor=white" alt="CrewAI"/>
+<img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/>
+<img src="https://img.shields.io/badge/RAG-0F766E?style=for-the-badge" alt="RAG"/>
+<img src="https://img.shields.io/badge/LlamaIndex-7C3AED?style=for-the-badge" alt="LlamaIndex"/>
+<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6F3C?style=for-the-badge" alt="ChromaDB"/>
+<img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
+<img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+<img src="https://img.shields.io/badge/Claude%20%2F%20Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic"/>
+<img src="https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+</p>
+
+---
+
+# 🌐 Software &amp; MLOps
 
 <p align="left">
 
@@ -74,13 +104,6 @@
 <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
 <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO"/>
-<img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
 <img src="https://img.shields.io/badge/DVC-945DD6?style=for-the-badge&logo=dvc&logoColor=white" alt="DVC"/>
 <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLflow"/>
 <img src="https://img.shields.io/badge/Weights%20%26%20Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" alt="Weights & Biases"/>
@@ -103,6 +126,9 @@
 
 <p align="left">
 
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" alt="Excel"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white" alt="SciPy"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
