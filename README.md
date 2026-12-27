@@ -24,19 +24,19 @@
 # 🚀 Featured Work
 
 - 🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** *(Python · MPL-2.0)*  
-  Adaptive multi-model collaboration framework for edge hardware (`<8 GB RAM`), featuring a shared canonical workspace, 4-tier resilient JSON patching, and a grounded evidence ledger for heterogeneous LLMs/SLMs.
+  Lets multiple local AI models collaborate on one shared answer to get better quality on low-RAM (`<8 GB`) laptops and edge devices.
 
 - 🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** *(C / C++ / Python / React · NIDAR 2026)*  
-  PX4-based Ground Control Station for GPS-denied (3D LiDAR &amp; 2D SLAM), GPS-enabled (MapLibre 3D terrain &amp; mission planning), and simulated autonomous flight with Electron, FastAPI, ROS 2, and a unified `nsh>` MAVLink console.
+  PX4 drone Ground Control Station for indoor GPS-denied LiDAR/SLAM flight, outdoor 3D map missions, and 3D flight simulation in one desktop &amp; web cockpit.
 
 - 🔹 **[evollm](https://github.com/satyamsrj/evollm)** *(Python · MIT)*  
-  Evidence-gated weight-only continual learning framework that lets LLMs evolve across conversations via fail-closed provenance triage and spectral filtering—without replay buffers, vector databases, or persistent optimizer state.
+  Lets language models learn new knowledge directly from conversations by safely updating their weights—without needing a vector database or saved chat replay.
 
 - 🔹 **[Decentralized-model-training](https://github.com/satyamsrj/Decentralized-model-training)** *(Python · Apache-2.0)*  
-  Peer-to-peer ML swarm &amp; local cluster for collaborative, fault-tolerant model training across heterogeneous laptops over Wi-Fi, 5G hotspots, or USB-LAN with zero central parameter server.
+  Trains machine learning models across multiple laptops over Wi-Fi, 5G hotspots, or USB-LAN with no central server required.
 
 - 🔹 **criticode** *(Private · Python)*  
-  Deterministic, LLM-free requirement-aware auditing for Python projects—links YAML/JSON requirements (`REQ-*`) to code and tests, runs structural, traceability, stub-detection, and `pytest` line-execution checks with SQLite evidence tracking, exposed via Python API, CLI, and `criticode-mcp` MCP server.
+  Checks Python projects against a requirements list (without using an LLM) to verify that every requirement has real working code and passing tests—usable via Python API, CLI, and MCP server.
 
 ---
 
