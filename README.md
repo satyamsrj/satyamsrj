@@ -26,8 +26,6 @@
 🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** — Off-grid Ground Control Station with GPS mission planning, survey grids, geofencing, and 3D LiDAR/map viewport  
 🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** — Adaptive multi-model collaboration for sub-50M edge SLMs via a shared canonical workspace  
 🔹 **[evollm](https://github.com/satyamsrj/evollm)** — Evidence-gated weight-only continual learning from independent conversations  
-🔹 **[AERIXIS-DRONE-AUTOMATION-SOFTWARE-](https://github.com/satyamsrj/AERIXIS-DRONE-AUTOMATION-SOFTWARE-)** — Autonomous indoor drone GCS with WebSocket control, optical flow, and MJPEG streaming  
-🔹 **[ASTRA_AIR_MOUSE_](https://github.com/satyamsrj/ASTRA_AIR_MOUSE_)** — Real-time low-latency manual control and local Cartesian position-hold stack for PX4/Jetson  
 
 ---
 
