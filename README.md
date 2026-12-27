@@ -23,11 +23,20 @@
 
 # 🚀 Featured Work
 
-🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** — Resource-aware framework for local collaboration between heterogeneous LLMs (`Python`, MPL-2.0)  
-🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** — GPS-denied navigation using LiDAR &amp; Off-grid Ground Control Station — NIDAR 2026 project  
-🔹 **[evollm](https://github.com/satyamsrj/evollm)** — Experimental continual-learning framework enabling LLMs to evolve neural weights through conversations (`Python`, MIT)  
-🔹 **[Decentralized-model-training](https://github.com/satyamsrj/Decentralized-model-training)** — Decentralized ML model training pipeline (`Python`, Apache-2.0)  
-🔹 **criticode** *(Private)* — Python *(GPL-3.0)*  
+- 🔹 **[codraft-plus](https://github.com/satyamsrj/codraft-plus)** *(Python · MPL-2.0)*  
+  Adaptive multi-model collaboration framework for edge hardware (`<8 GB RAM`), featuring a shared canonical workspace, 4-tier resilient JSON patching, and a grounded evidence ledger for heterogeneous LLMs/SLMs.
+
+- 🔹 **[offgrid-gcs](https://github.com/satyamsrj/offgrid-gcs)** *(C / C++ / Python / React · NIDAR 2026)*  
+  PX4-based Ground Control Station for GPS-denied (3D LiDAR &amp; 2D SLAM), GPS-enabled (MapLibre 3D terrain &amp; mission planning), and simulated autonomous flight with Electron, FastAPI, ROS 2, and a unified `nsh>` MAVLink console.
+
+- 🔹 **[evollm](https://github.com/satyamsrj/evollm)** *(Python · MIT)*  
+  Evidence-gated weight-only continual learning framework that lets LLMs evolve across conversations via fail-closed provenance triage and spectral filtering—without replay buffers, vector databases, or persistent optimizer state.
+
+- 🔹 **[Decentralized-model-training](https://github.com/satyamsrj/Decentralized-model-training)** *(Python · Apache-2.0)*  
+  Peer-to-peer ML swarm &amp; local cluster for collaborative, fault-tolerant model training across heterogeneous laptops over Wi-Fi, 5G hotspots, or USB-LAN with zero central parameter server.
+
+- 🔹 **criticode** *(Private · Python · GPL-3.0)*  
+  *Private repository — details available on request.*
 
 ---
 
