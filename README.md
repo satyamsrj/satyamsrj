@@ -5,7 +5,7 @@
 </p>
 
 <h3 align="center">
-🚀 B.Tech CSE Student | 🤖 Robotics &amp; Drone Engineer | 🧠 AI, Agents &amp; RAG Builder | ⚙️ MLOps &amp; Embedded Developer
+🚀 B.Tech AIML Student | 🤖 Robotics &amp; Drone Engineer | 🧠 AI, Agents &amp; RAG Builder | ⚙️ MLOps &amp; Embedded Developer
 </h3>
 
 ---
